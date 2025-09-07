@@ -1,0 +1,218 @@
+[
+  {
+    "date" : "2025-04-20",
+    "length" : 30,
+    "pType" : "solo",
+    "pieces" : [
+      {
+        "name" : "Mozart"
+      }
+    ],
+    "comments" : [
+      "tired"
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-04-23",
+    "length" : 90,
+    "pType" : "accompaniment",
+    "pieces" : [
+      {
+        "name" : "Sibelius concerto"
+      },
+      {
+        "name" : " Mozart"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+      {
+        "name" : "Salla"
+      }
+    ]
+  },
+  {
+    "date" : "2025-04-29",
+    "length" : 60,
+    "pType" : "solo",
+    "pieces" : [
+      {
+        "name" : "Mozart"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-04-21",
+    "length" : 120,
+    "pType" : "orchestra",
+    "pieces" : [
+      {
+        "name" : "Saber Dance"
+      }
+    ],
+    "comments" : [
+      "many people sick"
+    ],
+    "people" : [
+      {
+        "name" : "Vuokko"
+      }
+    ]
+  },
+  {
+    "date" : "2025-05-05",
+    "length" : 120,
+    "pType" : "orchestra",
+    "pieces" : [
+      {
+        "name" : "Saber dance"
+      },
+      {
+        "name" : " concerto"
+      }
+    ],
+    "comments" : [
+      "Last practice before concert!"
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-05-14",
+    "length" : 30,
+    "pType" : "accompaniment",
+    "pieces" : [
+      {
+        "name" : "Mozart"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+      {
+        "name" : "Patricia"
+      },
+      {
+        "name" : " Salla"
+      }
+    ]
+  },
+  {
+    "date" : "2025-05-05",
+    "length" : 30,
+    "pType" : "solo",
+    "pieces" : [
+      {
+        "name" : "Mozart"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-05-17",
+    "length" : 15,
+    "pType" : "solo",
+    "pieces" : [
+      {
+        "name" : "scales"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-05-09",
+    "length" : 90,
+    "pType" : "concert",
+    "pieces" : [
+      {
+        "name" : "Saber Dance"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-04-19",
+    "length" : 60,
+    "pType" : "lesson",
+    "pieces" : [
+      {
+        "name" : "Paganini caprice"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+      {
+        "name" : "Grazyna"
+      }
+    ]
+  },
+  {
+    "date" : "2025-05-18",
+    "length" : 90,
+    "pType" : "solo",
+    "pieces" : [
+      {
+        "name" : "scales"
+      },
+      {
+        "name" : " Paganini"
+      }
+    ],
+    "comments" : [
+      "rainy day!"
+    ],
+    "people" : [
+    ]
+  },
+  {
+    "date" : "2025-05-19",
+    "length" : 90,
+    "pType" : "lesson",
+    "pieces" : [
+      {
+        "name" : "scales"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+      {
+        "name" : "Grazyna"
+      },
+      {
+        "name" : " Viola"
+      }
+    ]
+  },
+  {
+    "date" : "2025-05-28",
+    "length" : 120,
+    "pType" : "orchestra",
+    "pieces" : [
+      {
+        "name" : "Lark ascending"
+      }
+    ],
+    "comments" : [
+    ],
+    "people" : [
+    ]
+  }
+]
